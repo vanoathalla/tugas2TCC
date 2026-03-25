@@ -60,11 +60,11 @@ input, textarea {
 
 input:focus, textarea:focus {
     outline: none;
-    background-color: #e5e5ea; /* Sedikit lebih gelap saat fokus */
+    background-color: #e5e5ea; 
 }
 
 input::placeholder, textarea::placeholder {
-    color: #8e8e93; /* Warna placeholder iOS */
+    color: #8e8e93; 
 }
 
 textarea {
@@ -72,7 +72,6 @@ textarea {
     resize: none;
 }
 
-/* Tombol Utama (Hitam Pekat - Monochrome) */
 #btnSimpan {
     width: 100%;
     padding: 16px;
@@ -87,32 +86,28 @@ textarea {
 }
 
 #btnSimpan:hover {
-    background-color: #1c1c1e; /* Sedikit lebih terang saat hover */
+    background-color: #1c1c1e; 
 }
 
 #btnSimpan:active {
-    transform: scale(0.98); /* Efek tekan (haptic feedback visual) */
+    transform: scale(0.98); 
 }
 
-/* Kontainer Catatan */
 #notesContainer {
     display: flex;
     flex-direction: column;
     gap: 15px;
 }
 
-/* Item Catatan (Clean Monochrome) */
 .note-item {
     background: #ffffff;
     padding: 20px;
-    /* Border tipis abu-abu untuk memisahkan */
     border: 1px solid #e5e5ea; 
     border-radius: 16px;
     transition: box-shadow 0.2s ease;
 }
 
 .note-item:hover {
-    /* Sedikit highlight saat hover */
     box-shadow: 0 4px 12px rgba(0,0,0,0.03);
 }
 
@@ -128,10 +123,9 @@ textarea {
     font-size: 1rem;
     line-height: 1.4;
     margin-bottom: 18px;
-    color: #3a3a3c; /* Hitam keabu-abuan untuk teks isi */
+    color: #3a3a3c; 
 }
 
-/* Tombol Aksi (Hapus/Edit - Monochrome) */
 .actions {
     display: flex;
     gap: 8px;
@@ -148,7 +142,6 @@ textarea {
     transition: background-color 0.1s ease;
 }
 
-/* Tombol Edit (Abu-abu Muda) */
 .actions button.edit {
     background-color: #e5e5ea;
     color: #000000;
@@ -158,7 +151,6 @@ textarea {
     background-color: #d1d1d6;
 }
 
-/* Tombol Hapus (Hitam) */
 .actions button.delete {
     background-color: #000000;
     color: #ffffff;

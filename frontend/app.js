@@ -3,7 +3,6 @@ const API_URL = 'http://localhost:3000/notes';
 let editMode = false;
 let editId = null;
 
-// Ambil daftar catatan saat halaman dibuka
 window.onload = fetchNotes;
 
 async function fetchNotes() {
@@ -42,7 +41,6 @@ async function handleSimpan() {
         body: JSON.stringify({ judul, isi })
     });
 
-    // Reset Form
     document.getElementById('judul').value = '';
     document.getElementById('isi').value = '';
     editMode = false;

@@ -4,16 +4,14 @@ const cors = require('cors');
 
 const app = express();
 
-// WAJIB: Izin akses dari frontend (CORS)
 app.use(cors());
 app.use(express.json());
 app.use(express.urlencoded({ extended: true }));
 
-// Konfigurasi Database Lokal
 const db = mysql.createConnection({
-    host: '35.193.163.236',
+    host: '34.121.185.30',
     user: 'vano',
-    password: 'vano', // Kosongkan jika pakai XAMPP default
+    password: 'vano', 
     database: 'notes_db'
 });
 
@@ -25,7 +23,6 @@ db.connect((err) => {
     console.log('Database MySQL Terkoneksi!');
 });
 
-// Ambil Semua Catatan
 app.get('/notes', (req, res) => {
     db.query('SELECT * FROM notes ORDER BY tanggal_dibuat DESC', (err, results) => {
         if (err) return res.status(500).send(err);
@@ -33,7 +30,6 @@ app.get('/notes', (req, res) => {
     });
 });
 
-// Tambah Catatan
 app.post('/notes', (req, res) => {
     const { judul, isi } = req.body;
     db.query('INSERT INTO notes (judul, isi) VALUES (?, ?)', [judul, isi], (err, result) => {
@@ -42,7 +38,6 @@ app.post('/notes', (req, res) => {
     });
 });
 
-// Update/Edit Catatan
 app.put('/notes/:id', (req, res) => {
     const { judul, isi } = req.body;
     db.query('UPDATE notes SET judul = ?, isi = ? WHERE id = ?', [judul, isi, req.params.id], (err) => {
@@ -51,7 +46,6 @@ app.put('/notes/:id', (req, res) => {
     });
 });
 
-// Hapus Catatan
 app.delete('/notes/:id', (req, res) => {
     db.query('DELETE FROM notes WHERE id = ?', [req.params.id], (err) => {
         if (err) return res.status(500).send(err);
