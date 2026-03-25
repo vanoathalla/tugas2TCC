@@ -11,9 +11,9 @@ app.use(express.urlencoded({ extended: true }));
 
 // Konfigurasi Database Lokal
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: '', // Kosongkan jika pakai XAMPP default
+    host: '35.193.163.236',
+    user: 'vano',
+    password: 'vano', // Kosongkan jika pakai XAMPP default
     database: 'notes_db'
 });
 
