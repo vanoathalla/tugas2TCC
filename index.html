@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aplikasi Notes - Tugas Cloud</title>
+    <style>
+        body { font-family: Arial, sans-serif; max-width: 600px; margin: 20px auto; padding: 20px; background-color: #f9f9f9; }
+        .container { background: white; padding: 20px; border-radius: 8px; box-shadow: 0 0 10px rgba(0,0,0,0.1); }
+        input, textarea { width: 100%; margin-bottom: 10px; padding: 10px; box-sizing: border-box; }
+        button { padding: 10px 15px; background-color: #28a745; color: white; border: none; cursor: pointer; border-radius: 4px; }
+        button:hover { background-color: #218838; }
+        .note-card { border: 1px solid #ddd; padding: 15px; margin-top: 15px; border-radius: 5px; background: #fff; }
+        .btn-hapus { background-color: #dc3545; margin-top: 10px; }
+        .btn-hapus:hover { background-color: #c82333; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h2>Aplikasi Notes Lokal</h2>
+        <form id="noteForm">
+            <input type="text" id="judul" placeholder="Judul Catatan" required>
+            <textarea id="isi" rows="4" placeholder="Isi Catatan" required></textarea>
+            <button type="submit">Tambah Catatan</button>
+        </form>
+        <hr>
+        <div id="notesList"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
