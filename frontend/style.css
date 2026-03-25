@@ -1,0 +1,169 @@
+/* Reset Dasar - Estetika iOS 26 */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    /* Pakai font system iOS yang clean */
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol"; 
+    -webkit-font-smoothing: antialiased; /* Font lebih halus di macOS/iOS */
+}
+
+body {
+    background-color: #f2f2f7; /* Abu-abu sangat muda khas background iOS */
+    color: #000000;
+    display: flex;
+    justify-content: center;
+    min-height: 100vh;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 480px;
+    background: #ffffff;
+    /* Border-radius besar dan halus khas iOS */
+    border-radius: 20px; 
+    padding: 25px;
+    /* Bayangan sangat lembut (soft shadow) */
+    box-shadow: 0 10px 30px rgba(0,0,0,0.04); 
+}
+
+/* Header */
+h1 {
+    text-align: left; /* iOS style: rata kiri */
+    font-weight: 800; /* Super bold */
+    font-size: 2.2rem;
+    letter-spacing: -1px;
+    margin-bottom: 25px;
+    color: #000000;
+}
+
+/* Group Input */
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+input, textarea {
+    width: 100%;
+    padding: 16px;
+    /* Input field ala iOS: abu-abu muda, tanpa border tajam */
+    background-color: #f2f2f7; 
+    border: none;
+    border-radius: 12px;
+    font-size: 1rem;
+    color: #000000;
+    transition: background-color 0.2s ease;
+}
+
+input:focus, textarea:focus {
+    outline: none;
+    background-color: #e5e5ea; /* Sedikit lebih gelap saat fokus */
+}
+
+input::placeholder, textarea::placeholder {
+    color: #8e8e93; /* Warna placeholder iOS */
+}
+
+textarea {
+    height: 110px;
+    resize: none;
+}
+
+/* Tombol Utama (Hitam Pekat - Monochrome) */
+#btnSimpan {
+    width: 100%;
+    padding: 16px;
+    background-color: #000000;
+    color: #ffffff;
+    border: none;
+    border-radius: 14px;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.2s ease, transform 0.1s ease;
+}
+
+#btnSimpan:hover {
+    background-color: #1c1c1e; /* Sedikit lebih terang saat hover */
+}
+
+#btnSimpan:active {
+    transform: scale(0.98); /* Efek tekan (haptic feedback visual) */
+}
+
+/* Kontainer Catatan */
+#notesContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+/* Item Catatan (Clean Monochrome) */
+.note-item {
+    background: #ffffff;
+    padding: 20px;
+    /* Border tipis abu-abu untuk memisahkan */
+    border: 1px solid #e5e5ea; 
+    border-radius: 16px;
+    transition: box-shadow 0.2s ease;
+}
+
+.note-item:hover {
+    /* Sedikit highlight saat hover */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.03);
+}
+
+.note-item h3 {
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: -0.5px;
+    margin-bottom: 8px;
+    color: #000000;
+}
+
+.note-item p {
+    font-size: 1rem;
+    line-height: 1.4;
+    margin-bottom: 18px;
+    color: #3a3a3c; /* Hitam keabu-abuan untuk teks isi */
+}
+
+/* Tombol Aksi (Hapus/Edit - Monochrome) */
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.actions button {
+    width: auto;
+    padding: 10px 16px;
+    font-size: 0.85rem;
+    font-weight: 600;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: background-color 0.1s ease;
+}
+
+/* Tombol Edit (Abu-abu Muda) */
+.actions button.edit {
+    background-color: #e5e5ea;
+    color: #000000;
+}
+
+.actions button.edit:hover {
+    background-color: #d1d1d6;
+}
+
+/* Tombol Hapus (Hitam) */
+.actions button.delete {
+    background-color: #000000;
+    color: #ffffff;
+}
+
+.actions button.delete:hover {
+    background-color: #1c1c1e;
+}
